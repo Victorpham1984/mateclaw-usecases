@@ -1,6 +1,30 @@
 {
   "crawls": [
     {
+      "id": "crawl-1796198417298-kwrz",
+      "source_id": "yt-1772206131968-5g5vwi",
+      "status": "completed",
+      "videos_found": 3,
+      "videos_processed": 0,
+      "use_cases_created": 0,
+      "errors": [
+        {
+          "videoId": "87tHKfFoLoA",
+          "error": "OpenRouter API error: 404 - {\"error\":{\"message\":\"anthropic/claude-sonnet-4 is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\":\"user_2u21dLqUaWcL1eUwWezHoR3W1y9\"}"
+        },
+        {
+          "videoId": "sEYpIkrFAUA",
+          "error": "OpenRouter API error: 404 - {\"error\":{\"message\":\"anthropic/claude-sonnet-4 is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\":\"user_2u21dLqUaWcL1eUwWezHoR3W1y9\"}"
+        },
+        {
+          "videoId": "ez4UG_tOltM",
+          "error": "OpenRouter API error: 404 - {\"error\":{\"message\":\"anthropic/claude-sonnet-4 is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\":\"user_2u21dLqUaWcL1eUwWezHoR3W1y9\"}"
+        }
+      ],
+      "started_at": "2026-12-02T08:00:13.996Z",
+      "completed_at": "2026-12-02T08:00:17.298Z"
+    },
+    {
       "id": "crawl-1796198412960-ar53",
       "source_id": "yt-1772206123032-42kwm1",
       "status": "completed",
@@ -674,17 +698,6 @@
       "errors": [],
       "started_at": "2026-11-08T08:00:11.614Z",
       "completed_at": "2026-11-08T08:00:12.998Z"
-    },
-    {
-      "id": "crawl-1794038416010-hqrj",
-      "source_id": "yt-1772206131968-5g5vwi",
-      "status": "completed",
-      "videos_found": 0,
-      "videos_processed": 0,
-      "use_cases_created": 0,
-      "errors": [],
-      "started_at": "2026-11-07T08:00:14.881Z",
-      "completed_at": "2026-11-07T08:00:16.010Z"
     }
   ]
 }
