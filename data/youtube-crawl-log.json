@@ -1,6 +1,17 @@
 {
   "crawls": [
     {
+      "id": "crawl-1796457612246-cx8j",
+      "source_id": "yt-1772206123032-42kwm1",
+      "status": "completed",
+      "videos_found": 0,
+      "videos_processed": 0,
+      "use_cases_created": 0,
+      "errors": [],
+      "started_at": "2026-12-05T08:00:10.686Z",
+      "completed_at": "2026-12-05T08:00:12.246Z"
+    },
+    {
       "id": "crawl-1796371216956-wkj4",
       "source_id": "yt-1772206131968-5g5vwi",
       "status": "completed",
@@ -700,17 +711,6 @@
       ],
       "started_at": "2026-11-10T08:00:13.570Z",
       "completed_at": "2026-11-10T08:00:16.233Z"
-    },
-    {
-      "id": "crawl-1794297612574-6of1",
-      "source_id": "yt-1772206123032-42kwm1",
-      "status": "completed",
-      "videos_found": 0,
-      "videos_processed": 0,
-      "use_cases_created": 0,
-      "errors": [],
-      "started_at": "2026-11-10T08:00:10.883Z",
-      "completed_at": "2026-11-10T08:00:12.574Z"
     }
   ]
 }
