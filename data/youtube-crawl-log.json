@@ -1,6 +1,26 @@
 {
   "crawls": [
     {
+      "id": "crawl-1797667217070-ieji",
+      "source_id": "yt-1772206131968-5g5vwi",
+      "status": "completed",
+      "videos_found": 2,
+      "videos_processed": 0,
+      "use_cases_created": 0,
+      "errors": [
+        {
+          "videoId": "C1c_VuPPf9Q",
+          "error": "OpenRouter API error: 404 - {\"error\":{\"message\":\"anthropic/claude-sonnet-4 is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\":\"user_2u21dLqUaWcL1eUwWezHoR3W1y9\"}"
+        },
+        {
+          "videoId": "b4uvP8CrK6o",
+          "error": "OpenRouter API error: 404 - {\"error\":{\"message\":\"anthropic/claude-sonnet-4 is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\":\"user_2u21dLqUaWcL1eUwWezHoR3W1y9\"}"
+        }
+      ],
+      "started_at": "2026-12-19T08:00:14.551Z",
+      "completed_at": "2026-12-19T08:00:17.070Z"
+    },
+    {
       "id": "crawl-1797667213469-cs33",
       "source_id": "yt-1772206123032-42kwm1",
       "status": "completed",
@@ -825,22 +845,6 @@
       "errors": [],
       "started_at": "2026-11-25T08:00:10.677Z",
       "completed_at": "2026-11-25T08:00:13.480Z"
-    },
-    {
-      "id": "crawl-1795507215111-f3ag",
-      "source_id": "yt-1772206131968-5g5vwi",
-      "status": "completed",
-      "videos_found": 1,
-      "videos_processed": 0,
-      "use_cases_created": 0,
-      "errors": [
-        {
-          "videoId": "MkeKXJzJo98",
-          "error": "OpenRouter API error: 404 - {\"error\":{\"message\":\"anthropic/claude-sonnet-4 is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\":\"user_2u21dLqUaWcL1eUwWezHoR3W1y9\"}"
-        }
-      ],
-      "started_at": "2026-11-24T08:00:13.081Z",
-      "completed_at": "2026-11-24T08:00:15.111Z"
     }
   ]
 }
