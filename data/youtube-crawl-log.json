@@ -1,6 +1,30 @@
 {
   "crawls": [
     {
+      "id": "crawl-1798531217167-qtnt",
+      "source_id": "yt-1772206123032-42kwm1",
+      "status": "completed",
+      "videos_found": 3,
+      "videos_processed": 0,
+      "use_cases_created": 0,
+      "errors": [
+        {
+          "videoId": "8yrruncXixw",
+          "error": "OpenRouter API error: 404 - {\"error\":{\"message\":\"anthropic/claude-sonnet-4 is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\":\"user_2u21dLqUaWcL1eUwWezHoR3W1y9\"}"
+        },
+        {
+          "videoId": "neWXQtq9XMk",
+          "error": "OpenRouter API error: 404 - {\"error\":{\"message\":\"anthropic/claude-sonnet-4 is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\":\"user_2u21dLqUaWcL1eUwWezHoR3W1y9\"}"
+        },
+        {
+          "videoId": "ITthggIvoN4",
+          "error": "OpenRouter API error: 404 - {\"error\":{\"message\":\"anthropic/claude-sonnet-4 is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\":\"user_2u21dLqUaWcL1eUwWezHoR3W1y9\"}"
+        }
+      ],
+      "started_at": "2026-12-29T08:00:10.837Z",
+      "completed_at": "2026-12-29T08:00:17.167Z"
+    },
+    {
       "id": "crawl-1798444817111-li19",
       "source_id": "yt-1772206131968-5g5vwi",
       "status": "completed",
@@ -960,17 +984,6 @@
       ],
       "started_at": "2026-12-04T08:00:13.581Z",
       "completed_at": "2026-12-04T08:00:16.956Z"
-    },
-    {
-      "id": "crawl-1796371212641-t40n",
-      "source_id": "yt-1772206123032-42kwm1",
-      "status": "completed",
-      "videos_found": 0,
-      "videos_processed": 0,
-      "use_cases_created": 0,
-      "errors": [],
-      "started_at": "2026-12-04T08:00:10.846Z",
-      "completed_at": "2026-12-04T08:00:12.641Z"
     }
   ]
 }
