@@ -1,6 +1,26 @@
 {
   "crawls": [
     {
+      "id": "crawl-1798704013802-d422",
+      "source_id": "yt-1772206123032-42kwm1",
+      "status": "completed",
+      "videos_found": 2,
+      "videos_processed": 0,
+      "use_cases_created": 0,
+      "errors": [
+        {
+          "videoId": "gVCu9-VxhTo",
+          "error": "OpenRouter API error: 404 - {\"error\":{\"message\":\"anthropic/claude-sonnet-4 is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\":\"user_2u21dLqUaWcL1eUwWezHoR3W1y9\"}"
+        },
+        {
+          "videoId": "7dFFHpDoTHQ",
+          "error": "OpenRouter API error: 404 - {\"error\":{\"message\":\"anthropic/claude-sonnet-4 is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\":\"user_2u21dLqUaWcL1eUwWezHoR3W1y9\"}"
+        }
+      ],
+      "started_at": "2026-12-31T08:00:10.793Z",
+      "completed_at": "2026-12-31T08:00:13.802Z"
+    },
+    {
       "id": "crawl-1798617619074-gid2",
       "source_id": "yt-1772206131968-5g5vwi",
       "status": "completed",
@@ -982,17 +1002,6 @@
       ],
       "started_at": "2026-12-06T08:00:14.575Z",
       "completed_at": "2026-12-06T08:00:17.820Z"
-    },
-    {
-      "id": "crawl-1796544013286-06cz",
-      "source_id": "yt-1772206123032-42kwm1",
-      "status": "completed",
-      "videos_found": 0,
-      "videos_processed": 0,
-      "use_cases_created": 0,
-      "errors": [],
-      "started_at": "2026-12-06T08:00:11.585Z",
-      "completed_at": "2026-12-06T08:00:13.286Z"
     }
   ]
 }
