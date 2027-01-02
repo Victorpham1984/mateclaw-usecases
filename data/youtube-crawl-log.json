@@ -1,6 +1,30 @@
 {
   "crawls": [
     {
+      "id": "crawl-1798876819824-pbmb",
+      "source_id": "yt-1772206131968-5g5vwi",
+      "status": "completed",
+      "videos_found": 3,
+      "videos_processed": 0,
+      "use_cases_created": 0,
+      "errors": [
+        {
+          "videoId": "hP-C4QbQZMs",
+          "error": "OpenRouter API error: 404 - {\"error\":{\"message\":\"anthropic/claude-sonnet-4 is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\":\"user_2u21dLqUaWcL1eUwWezHoR3W1y9\"}"
+        },
+        {
+          "videoId": "tkGtlKZieDg",
+          "error": "OpenRouter API error: 404 - {\"error\":{\"message\":\"anthropic/claude-sonnet-4 is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\":\"user_2u21dLqUaWcL1eUwWezHoR3W1y9\"}"
+        },
+        {
+          "videoId": "8g6MZkwrD6c",
+          "error": "OpenRouter API error: 404 - {\"error\":{\"message\":\"anthropic/claude-sonnet-4 is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\":\"user_2u21dLqUaWcL1eUwWezHoR3W1y9\"}"
+        }
+      ],
+      "started_at": "2027-01-02T08:00:16.638Z",
+      "completed_at": "2027-01-02T08:00:19.824Z"
+    },
+    {
       "id": "crawl-1798876815564-i7g5",
       "source_id": "yt-1772206123032-42kwm1",
       "status": "completed",
@@ -1002,22 +1026,6 @@
       "errors": [],
       "started_at": "2026-12-09T08:00:11.025Z",
       "completed_at": "2026-12-09T08:00:13.002Z"
-    },
-    {
-      "id": "crawl-1796716816586-f8g5",
-      "source_id": "yt-1772206131968-5g5vwi",
-      "status": "completed",
-      "videos_found": 1,
-      "videos_processed": 0,
-      "use_cases_created": 0,
-      "errors": [
-        {
-          "videoId": "No8_3LLhmrw",
-          "error": "OpenRouter API error: 404 - {\"error\":{\"message\":\"anthropic/claude-sonnet-4 is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\":\"user_2u21dLqUaWcL1eUwWezHoR3W1y9\"}"
-        }
-      ],
-      "started_at": "2026-12-08T08:00:14.442Z",
-      "completed_at": "2026-12-08T08:00:16.586Z"
     }
   ]
 }
